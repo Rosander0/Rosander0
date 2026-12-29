@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 296" width="760" height="296" role="img" aria-labelledby="t d">
+  <title id="t">Vraj Prajapati (@Rosander0) — Profile Overview</title>
+  <desc id="d">B.Tech Computer Engineering, DJSCE Mumbai, class of 2029. AI, computer vision, developer tooling, systems. 10 merged PRs to TheAlgorithms/Java.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .b1 { animation: pop 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s 1 both; }
+      .b2 { animation: pop 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.25s 1 both; }
+      .b3 { animation: pop 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.45s 1 both; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .b1, .b2, .b3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    @keyframes pop { 0% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: translateY(0); } }
+  </style>
+
+  <!-- Tile 1: Main Identity -->
+  <g class="b1">
+    <rect x="2" y="2" width="470" height="292" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+    <circle cx="32" cy="36" r="4" fill="#38BDF8"/>
+    <text x="45" y="40.5" class="mono" font-size="12.5" letter-spacing="1" fill="#8B949E">ROSANDER0 · MUMBAI, IN</text>
+    <text x="28" y="102" class="sans" font-size="42" font-weight="700" letter-spacing="-1" fill="#F0F6FC">Vraj Prajapati</text>
+    <text x="28" y="140" class="sans" font-size="18" fill="#C9D1D9">B.Tech Computer Engineering</text>
+    <text x="28" y="166" class="sans" font-size="17" fill="#8B949E">DJSCE Mumbai · Class of 2029</text>
+    <line x1="28" y1="202" x2="444" y2="202" stroke="#21262D" stroke-width="1.2"/>
+    <text x="28" y="236" class="sans" font-size="16.5" fill="#C9D1D9">Building deterministic developer tools, computer</text>
+    <text x="28" y="261" class="sans" font-size="16.5" fill="#C9D1D9">vision pipelines, practical AI, and clean systems.</text>
+  </g>
+
+  <!-- Tile 2: Four Focus Domains -->
+  <g class="b2">
+    <rect x="486" y="2" width="272" height="162" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+    <text x="510" y="34" class="mono" font-size="11.5" letter-spacing="1.4" fill="#38BDF8">FOCUS AREAS</text>
+    <rect x="510" y="50" width="108" height="42" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="564" y="76" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#E6EDF3">AI</text>
+    <rect x="626" y="50" width="108" height="42" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="680" y="76" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#E6EDF3">Vision</text>
+    <rect x="510" y="102" width="108" height="42" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="564" y="128" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#E6EDF3">Tooling</text>
+    <rect x="626" y="102" width="108" height="42" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="680" y="128" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#E6EDF3">Systems</text>
+  </g>
+
+  <!-- Tile 3: Verified Open Source -->
+  <g class="b3">
+    <rect x="486" y="178" width="272" height="116" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+    <text x="510" y="210" class="mono" font-size="11.5" letter-spacing="1.4" fill="#34D399">OPEN SOURCE</text>
+    <text x="510" y="248" class="sans" font-size="26" font-weight="700" fill="#F0F6FC">10 merged PRs</text>
+    <text x="510" y="274" class="mono" font-size="14.5" fill="#8B949E">TheAlgorithms/Java</text>
+  </g>
+</svg>
